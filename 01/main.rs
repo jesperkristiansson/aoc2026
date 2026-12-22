@@ -1,6 +1,27 @@
 use std::io;
 use std::collections::HashMap;
 
+// #[derive(Debug)]
+// struct Foo{
+//     num: u32,
+//     rest: String,
+// }
+//
+// impl std::str::FromStr for Foo{
+//     type Err = std::fmt::Error;
+//
+//     fn from_str(s: &str) -> Result<Self, Self::Err>{
+//         let (num, rest) = s
+//             .split_once(' ')
+//             .ok_or(std::fmt::Error)?;
+//
+//         let num: u32 = num.parse().unwrap();
+//         let rest: String = rest.parse().unwrap();
+//
+//         return Ok(Foo{ num: num, rest: rest});
+//     }
+// }
+
 fn main(){
     let lines = io::stdin().lines();
 
